@@ -1,0 +1,8 @@
+{
+  "description": "Live2D风动态角色房间点击发声、时段季节随机台词。",
+  "entry": "client/dist/index.html",
+  "name": "动态语音房间",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "dynamic-voice-room"
+}

@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "动态语音房间",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "语音房间",
+    "动态角色",
+    "台词库"
+  ],
+  "summary": "点房间物件她就说话，台词随时段季节变",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
